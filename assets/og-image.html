@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Imam Taufiq Hermawan — social preview</title>
+    <!--
+      Source template for assets/og-image.png (1200x627).
+      Palette and type match css/style.css (dark theme tokens, Poppins, Fira Code).
+      Role lines are the ones already used on the site.
+      Regenerate from the repo root:
+        npm install --no-save playwright-core
+        node scripts/render-og-image.mjs
+    -->
+    <style>
+      @font-face {
+        font-family: "Poppins";
+        font-style: normal;
+        font-weight: 800;
+        font-display: block;
+        src: url("fonts/Poppins-ExtraBold.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Poppins";
+        font-style: normal;
+        font-weight: 500;
+        font-display: block;
+        src: url("fonts/Poppins-Medium.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Fira Code";
+        font-style: normal;
+        font-weight: 600;
+        font-display: block;
+        src: url("fonts/FiraCode-SemiBold.woff2") format("woff2");
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 1200px;
+        height: 627px;
+        overflow: hidden;
+        background: #0f172a;
+      }
+
+      .stage {
+        position: relative;
+        width: 1200px;
+        height: 627px;
+        overflow: hidden;
+        background:
+          radial-gradient(540px 420px at 6% 12%, rgba(99, 102, 241, 0.55), transparent 68%),
+          radial-gradient(520px 440px at 98% 92%, rgba(236, 72, 153, 0.4), transparent 70%),
+          radial-gradient(380px 300px at 96% 8%, rgba(20, 184, 166, 0.28), transparent 72%),
+          #0f172a;
+      }
+
+      .edge {
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 7px;
+        background: linear-gradient(90deg, #6366f1 0%, #ec4899 58%, #14b8a6 100%);
+      }
+
+      .edge-top {
+        top: 0;
+      }
+
+      .edge-bottom {
+        bottom: 0;
+      }
+
+      .particles {
+        position: absolute;
+        inset: 0;
+        width: 1200px;
+        height: 627px;
+      }
+
+      .card {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 600px;
+        padding: 36px 40px 32px;
+        border-radius: 24px;
+        background:
+          linear-gradient(180deg, rgba(129, 140, 248, 0.1), transparent 38%),
+          #0f172a;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.55);
+        text-align: center;
+      }
+
+      .card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        padding: 1.5px;
+        background: linear-gradient(
+          145deg,
+          rgba(165, 180, 252, 0.95),
+          rgba(255, 255, 255, 0.12) 32%,
+          rgba(236, 72, 153, 0.55) 68%,
+          rgba(20, 184, 166, 0.7)
+        );
+        -webkit-mask:
+          linear-gradient(#000 0 0) content-box,
+          linear-gradient(#000 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        pointer-events: none;
+      }
+
+      .logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+        margin-bottom: 16px;
+        font-family: "Fira Code", monospace;
+        font-weight: 600;
+        font-size: 28px;
+        line-height: 1;
+        color: #f1f5f9;
+      }
+
+      .logo .bracket {
+        color: #818cf8;
+      }
+
+      h1 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 800;
+        font-size: 66px;
+        line-height: 1.04;
+        letter-spacing: -0.03em;
+        background-image: linear-gradient(135deg, #c7d2fe 0%, #818cf8 40%, #ec4899 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      .rule {
+        width: 72px;
+        height: 5px;
+        margin: 18px auto 18px;
+        border-radius: 3px;
+        background: linear-gradient(90deg, #6366f1, #ec4899);
+      }
+
+      .role {
+        font-family: "Fira Code", monospace;
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 1.45;
+        color: #14b8a6;
+      }
+
+      .role .line {
+        display: block;
+        white-space: nowrap;
+      }
+
+      .sep {
+        color: #818cf8;
+      }
+
+      .where {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 20px;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        font-size: 22px;
+        line-height: 1;
+        letter-spacing: 0.01em;
+        color: #cbd5e1;
+      }
+
+      .where svg {
+        width: 18px;
+        height: 18px;
+        flex: none;
+        fill: #818cf8;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <div class="edge edge-top"></div>
+      <div class="edge edge-bottom"></div>
+      <svg class="particles" viewBox="0 0 1200 627" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g fill="none" stroke="#818cf8" stroke-width="1.25" opacity="0.5">
+          <line x1="64" y1="132" x2="158" y2="74" />
+          <line x1="158" y1="74" x2="228" y2="168" />
+          <line x1="64" y1="132" x2="112" y2="246" />
+          <line x1="112" y1="246" x2="228" y2="168" />
+          <line x1="112" y1="246" x2="58" y2="360" />
+          <line x1="58" y1="360" x2="186" y2="404" />
+          <line x1="186" y1="404" x2="124" y2="522" />
+          <line x1="58" y1="360" x2="46" y2="500" />
+        </g>
+        <g fill="none" stroke="#818cf8" stroke-width="1.25" opacity="0.5">
+          <line x1="1028" y1="108" x2="1132" y2="62" />
+          <line x1="1132" y1="62" x2="1168" y2="176" />
+          <line x1="1028" y1="108" x2="984" y2="214" />
+          <line x1="984" y1="214" x2="1116" y2="256" />
+          <line x1="1116" y1="256" x2="1168" y2="176" />
+          <line x1="984" y1="214" x2="1052" y2="368" />
+          <line x1="1052" y1="368" x2="1152" y2="420" />
+          <line x1="1152" y1="420" x2="1076" y2="540" />
+          <line x1="1052" y1="368" x2="972" y2="478" />
+        </g>
+        <g>
+          <circle cx="64" cy="132" r="3.5" fill="#818cf8" />
+          <circle cx="158" cy="74" r="2.5" fill="#c7d2fe" />
+          <circle cx="228" cy="168" r="4" fill="#ec4899" />
+          <circle cx="112" cy="246" r="3" fill="#818cf8" />
+          <circle cx="58" cy="360" r="2.5" fill="#818cf8" />
+          <circle cx="186" cy="404" r="3.5" fill="#14b8a6" />
+          <circle cx="124" cy="522" r="3" fill="#818cf8" />
+          <circle cx="46" cy="500" r="2" fill="#c7d2fe" />
+          <circle cx="1028" cy="108" r="3.5" fill="#818cf8" />
+          <circle cx="1132" cy="62" r="2.5" fill="#c7d2fe" />
+          <circle cx="1168" cy="176" r="4" fill="#14b8a6" />
+          <circle cx="984" cy="214" r="3" fill="#818cf8" />
+          <circle cx="1116" cy="256" r="3" fill="#818cf8" />
+          <circle cx="1052" cy="368" r="3.5" fill="#ec4899" />
+          <circle cx="1152" cy="420" r="2.5" fill="#818cf8" />
+          <circle cx="1076" cy="540" r="3" fill="#818cf8" />
+          <circle cx="972" cy="478" r="2" fill="#c7d2fe" />
+        </g>
+      </svg>
+
+      <div class="card">
+        <div class="logo">
+          <span class="bracket">&lt;</span>
+          <span>ITH</span>
+          <span class="bracket">/&gt;</span>
+        </div>
+        <h1>Imam Taufiq<br />Hermawan</h1>
+        <div class="rule"></div>
+        <p class="role">
+          <span class="line">Fullstack Developer <span class="sep">/</span></span>
+          <span class="line">Technical Trainer <span class="sep">&amp;</span></span>
+          <span class="line">Subject Matter Expert</span>
+        </p>
+        <p class="where">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
+          </svg>
+          Jakarta, Indonesia
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
