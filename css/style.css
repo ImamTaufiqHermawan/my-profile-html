@@ -817,6 +817,7 @@ button {
   position: relative;
 }
 
+.skill-tags,
 .timeline-tags {
   display: flex;
   flex-wrap: wrap;

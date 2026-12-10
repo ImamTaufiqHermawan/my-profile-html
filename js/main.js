@@ -248,14 +248,11 @@ function initTypingEffect() {
   if (!typingText) return;
 
   const roles = [
-    "Full-Stack Developer",
-    "Squad Lead",
-    "Tech Trainer",
-    "Course Facilitator",
-    "Backend Expert",
-    "Frontend Specialist",
-    "DevOps Engineer",
-    "System Analyst",
+    "Fullstack Developer",
+    "Leading a team of 8",
+    "Technical Trainer",
+    "Subject Matter Expert",
+    "Secure SDLC Trainer",
   ];
 
   let roleIndex = 0;
@@ -415,17 +412,16 @@ function initContactForm() {
         message: formData.get("message"),
       };
 
-      // Show success message
+      const subject = encodeURIComponent(String(data.subject || "Hello"));
+      const body = encodeURIComponent(
+        `From: ${data.name} <${data.email}>\n\n${data.message}`
+      );
+      window.location.href = `mailto:imamtaufiq133@gmail.com?subject=${subject}&body=${body}`;
       showNotification(
-        "Message sent successfully! I'll get back to you soon.",
+        "Your email app should open. If it does not, write to imamtaufiq133@gmail.com.",
         "success"
       );
-
-      // Reset form
       form.reset();
-
-      // In a real application, you would send this data to a server
-      console.log("Form data:", data);
 
       // Example: Send to a backend API
       // fetch('/api/contact', {
