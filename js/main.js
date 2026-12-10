@@ -15,7 +15,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initScrollAnimations();
   initCounters();
   initSkillBars();
-  initContactForm();
   initCustomCursor();
   initScrollToTop();
   updateFooterYear();
@@ -391,55 +390,6 @@ function initSkillBars() {
   const skillsSection = document.getElementById("skills");
   if (skillsSection) {
     observer.observe(skillsSection);
-  }
-}
-
-// ===================================
-// Contact Form
-// ===================================
-function initContactForm() {
-  const form = document.getElementById("contact-form");
-
-  if (form) {
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-
-      const formData = new FormData(form);
-      const data = {
-        name: formData.get("name"),
-        email: formData.get("email"),
-        subject: formData.get("subject"),
-        message: formData.get("message"),
-      };
-
-      const subject = encodeURIComponent(String(data.subject || "Hello"));
-      const body = encodeURIComponent(
-        `From: ${data.name} <${data.email}>\n\n${data.message}`
-      );
-      window.location.href = `mailto:imamtaufiq133@gmail.com?subject=${subject}&body=${body}`;
-      showNotification(
-        "Your email app should open. If it does not, write to imamtaufiq133@gmail.com.",
-        "success"
-      );
-      form.reset();
-
-      // Example: Send to a backend API
-      // fetch('/api/contact', {
-      //     method: 'POST',
-      //     headers: {
-      //         'Content-Type': 'application/json',
-      //     },
-      //     body: JSON.stringify(data),
-      // })
-      // .then(response => response.json())
-      // .then(data => {
-      //     showNotification('Message sent successfully!', 'success');
-      //     form.reset();
-      // })
-      // .catch(error => {
-      //     showNotification('Failed to send message. Please try again.', 'error');
-      // });
-    });
   }
 }
 

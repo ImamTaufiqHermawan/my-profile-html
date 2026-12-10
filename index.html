@@ -19,6 +19,11 @@
     />
     <meta name="author" content="Imam Taufiq Hermawan" />
     <meta name="robots" content="index, follow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+    />
     <link rel="canonical" href="https://imamtaufiqhermawan.github.io/my-profile-html/" />
 
     <!-- Open Graph Meta Tags -->
@@ -68,9 +73,6 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
-
-    <!-- Particles.js -->
-    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css" />
@@ -182,8 +184,8 @@
             </p>
             <div class="hero-buttons">
               <a href="#contact" class="btn btn-primary">
-                <i class="fas fa-envelope"></i>
-                <span>Get In Touch</span>
+                <i class="fab fa-linkedin"></i>
+                <span>Contact</span>
               </a>
               <a
                 href="https://www.linkedin.com/in/imam-taufiq-hermawan-b23402103/"
@@ -840,20 +842,12 @@
     <section class="contact section" id="contact">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Get In Touch</h2>
-          <p class="section-subtitle">Let's work together</p>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">LinkedIn or GitHub</p>
         </div>
 
         <div class="contact-content">
           <div class="contact-info">
-            <div class="contact-card glass-card">
-              <div class="contact-icon">
-                <i class="fas fa-envelope"></i>
-              </div>
-              <h3>Email Me</h3>
-              <a href="mailto:imamtaufiq133@gmail.com">imamtaufiq133@gmail.com</a>
-            </div>
-
             <div class="contact-card glass-card">
               <div class="contact-icon">
                 <i class="fab fa-linkedin"></i>
@@ -890,59 +884,6 @@
               <p>Jakarta Metropolitan Area<br />Indonesia</p>
             </div>
           </div>
-
-          <div class="contact-form-wrapper glass-card">
-            <form class="contact-form" id="contact-form">
-              <div class="form-group">
-                <label for="name">Name</label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  required
-                  placeholder="Your Name"
-                />
-              </div>
-
-              <div class="form-group">
-                <label for="email">Email</label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  required
-                  placeholder="your.email@example.com"
-                />
-              </div>
-
-              <div class="form-group">
-                <label for="subject">Subject</label>
-                <input
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  required
-                  placeholder="Subject"
-                />
-              </div>
-
-              <div class="form-group">
-                <label for="message">Message</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="5"
-                  required
-                  placeholder="Your message here..."
-                ></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-primary btn-full">
-                <i class="fas fa-paper-plane"></i>
-                <span>Send Message</span>
-              </button>
-            </form>
-          </div>
         </div>
       </div>
     </section>
@@ -975,13 +916,6 @@
               aria-label="GitHub"
             >
               <i class="fab fa-github"></i>
-            </a>
-            <a
-              href="mailto:imamtaufiq133@gmail.com"
-              class="social-link"
-              aria-label="Email"
-            >
-              <i class="fas fa-envelope"></i>
             </a>
           </div>
 
