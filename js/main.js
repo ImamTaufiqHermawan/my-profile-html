@@ -249,6 +249,7 @@ function initTypingEffect() {
   const roles = [
     "Fullstack Developer",
     "Leading a team of 8",
+    "Story grooming and delivery",
     "Technical Trainer",
     "Subject Matter Expert",
     "Secure SDLC Trainer",

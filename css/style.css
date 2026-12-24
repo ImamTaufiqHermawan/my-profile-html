@@ -817,6 +817,11 @@ button {
   position: relative;
 }
 
+.timeline-description strong {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
 .skill-tags,
 .timeline-tags {
   display: flex;
